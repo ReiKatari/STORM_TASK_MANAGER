@@ -62,15 +62,15 @@
 
 <div>
 
-**Leistungsstarker Aufgaben- und Prozessmanager aus dem STORM SOFT Oekosystem auf Basis von SvelteKit, Node.js, MS SQL und Windows-Systeminspektion.**
+**Leistungsstarker Aufgaben- und Prozessmanager aus dem STORM SOFT Ökosystem auf Basis von SvelteKit, Node.js, MS SQL und Windows-Systeminspektion.**
 
 - **Reaktive Aufgabenoberflaeche**: Moderne Web-UI auf Basis von SvelteKit, Vite und fluessigen GSAP-Animationen.
 - **Datenbank und Sicherheit**: Anbindung an Microsoft SQL Server (mssql), JWT-Authentifizierung, Cookies und bcryptjs-Hashing.
 - **Automatisierung und Integration**: Zeitgesteuerte Hintergrundjobs mit node-cron sowie Anbindung an Google APIs.
 - **Detaillierte Windows-Prozessanalyse**: Einsicht in Prozessbaeume, geoeffnete Handles, geladene DLL-Module und aktive TCP/UDP-Verbindungen.
-- **Ausfallsicherer Hintergrundbetrieb**: Unterstuetzung fuer stillen Start und Dauerbetrieb ueber start_hidden.vbs und keep_alive.bat.
+- **Ausfallsicherer Hintergrundbetrieb**: Unterstützung für stillen Start und Dauerbetrieb über start_hidden.vbs und keep_alive.bat.
 
-Laden Sie Setup.exe oder Portable.zip fuer Windows herunter oder starten Sie den Quellcode mit npm install und npm run build.
+Laden Sie Setup.exe oder Portable.zip für Windows herunter oder starten Sie den Quellcode mit npm install und npm run build.
 
 </div>
 
